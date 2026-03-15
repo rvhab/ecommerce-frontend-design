@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand – My Cart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/page4-cart.css" />
+</head>
+<body>
+
+  <!-- ==============
+       TOP BAR  
+  ================ -->
+  <header class="top-bar">
+    <div class="inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        Brand
+      </a>
+
+      <!-- spacer -->
+      <div style="flex:1;"></div>
+
+      <nav class="topbar-icons">
+        <div class="topbar-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Profile
+        </div>
+        <div class="topbar-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Message
+        </div>
+        <div class="topbar-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          Orders
+        </div>
+        <div class="topbar-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          My cart
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cart-section">
+      <div class="inner">
+
+        <h1 class="cart-page-title">My cart (3)</h1>
+
+        <div class="cart-layout">
+
+          <!-- ============ LEFT: CART ITEMS ============ -->
+          <div>
+            <div class="cart-items-panel">
+
+              <!-- Cart Item 1 -->
+              <div class="cart-item">
+                <div class="cart-item-img">
+                  <img src="assets/tshirt.png" alt="T-shirt blue"
+                    onerror="this.parentElement.innerHTML='<div style=\'font-size:9px;color:#aaa;text-align:center;padding:4px;\'>cart-tshirt1.jpg</div>'" />
+                </div>
+                <div class="cart-item-info">
+                  <h4>T-shirts with multiple colors, for men</h4>
+                  <p class="cart-item-meta">Size: medium, Color: red, Material: Cotton</p>
+                  <p class="cart-item-seller">Seller: Artel Market</p>
+                  <div class="cart-item-actions">
+                    <button class="cart-action-btn remove" type="button">Remove</button>
+                    <button class="cart-action-btn save" type="button">Save for later</button>
+                  </div>
+                </div>
+                <div class="cart-item-right">
+                  <span class="cart-item-price">$78.99</span>
+                  <select class="qty-select" aria-label="Quantity">
+                    <option value="1">Qty: 1</option>
+                    <option value="2">Qty: 2</option>
+                    <option value="3">Qty: 3</option>
+                    <option value="5">Qty: 5</option>
+                    <option value="9" selected>Qty: 9</option>
+                    <option value="10">Qty: 10</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Cart Item 2 -->
+              <div class="cart-item">
+                <div class="cart-item-img">
+                  <img src="assets/wallet.png" alt="Men Wallet"
+                    onerror="this.parentElement.innerHTML='<div style=\'font-size:9px;color:#aaa;text-align:center;padding:4px;\'>cart-tshirt2.jpg</div>'" />
+                </div>
+                <div class="cart-item-info">
+                  <h4>Brown Leather Wallet, for men</h4>
+                  <p class="cart-item-meta">Size: medium, Color: brown, Material: Leather</p>
+                  <p class="cart-item-seller">Seller: Best factory LLC</p>
+                  <div class="cart-item-actions">
+                    <button class="cart-action-btn remove" type="button">Remove</button>
+                    <button class="cart-action-btn save" type="button">Save for later</button>
+                  </div>
+                </div>
+                <div class="cart-item-right">
+                  <span class="cart-item-price">$39.00</span>
+                  <select class="qty-select" aria-label="Quantity">
+                    <option value="1">Qty: 1</option>
+                    <option value="2">Qty: 2</option>
+                    <option value="3" selected>Qty: 3</option>
+                    <option value="5">Qty: 5</option>
+                    <option value="10">Qty: 10</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Cart Item 3 -->
+              <div class="cart-item">
+                <div class="cart-item-img">
+                  <img src="assets/silver-watch.png" alt="T-shirt lamp"
+                    onerror="this.parentElement.innerHTML='<div style=\'font-size:9px;color:#aaa;text-align:center;padding:4px;\'>cart-tshirt3.jpg</div>'" />
+                </div>
+                <div class="cart-item-info">
+                  <h4>Smart Watch, Silver color , Modern
+                  <p class="cart-item-meta">Size: medium, Color: silver, Material: Iron/steel</p>
+                  <p class="cart-item-seller">Seller: Artel Market</p>
+                  <div class="cart-item-actions">
+                    <button class="cart-action-btn remove" type="button">Remove</button>
+                    <button class="cart-action-btn save" type="button">Save for later</button>
+                  </div>
+                </div>
+                <div class="cart-item-right">
+                  <span class="cart-item-price">$170.50</span>
+                  <select class="qty-select" aria-label="Quantity">
+                    <option value="1" selected>Qty: 1</option>
+                    <option value="2">Qty: 2</option>
+                    <option value="3">Qty: 3</option>
+                    <option value="5">Qty: 5</option>
+                    <option value="10">Qty: 10</option>
+                  </select>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Cart bottom bar -->
+            <div class="cart-bottom-bar">
+              <a href="page2-listing.html" class="btn-back-shop">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="19 12 5 12"/><polyline points="12 5 5 12 12 19"/></svg>
+                Back to shop
+              </a>
+              <button class="btn-remove-all" type="button">Remove all</button>
+            </div>
+
+            <!-- Trust badges -->
+            <div class="trust-badges">
+              <div class="trust-badge">
+                <div class="trust-badge-icon">
+                  <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                </div>
+                <div class="trust-badge-text">
+                  <p>Secure payment</p>
+                  <span>Have you ever finally just</span>
+                </div>
+              </div>
+              <div class="trust-badge">
+                <div class="trust-badge-icon">
+                  <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                </div>
+                <div class="trust-badge-text">
+                  <p>Customer support</p>
+                  <span>Have you ever finally just</span>
+                </div>
+              </div>
+              <div class="trust-badge">
+                <div class="trust-badge-icon">
+                  <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <div class="trust-badge-text">
+                  <p>Free delivery</p>
+                  <span>Have you ever finally just</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ============ RIGHT: ORDER SUMMARY ============ -->
+          <div class="order-summary">
+
+            <!-- Coupon -->
+            <p style="font-size:13px;font-weight:600;color:var(--gray-700);">Have a coupon?</p>
+            <div class="coupon-row">
+              <input type="text" placeholder="Add coupon" aria-label="Coupon code" />
+              <button class="btn-apply" type="button">Apply</button>
+            </div>
+
+            <hr class="order-divider" />
+
+            <!-- Price breakdown -->
+            <div class="order-row">
+              <span>Subtotal:</span>
+              <span id="subtotal">$1403.97</span>
+            </div>
+            <div class="order-row">
+              <span>Discount:</span>
+              <span class="val-discount">- $60.00</span>
+            </div>
+            <div class="order-row">
+              <span>Tax:</span>
+              <span class="val-tax">+ $14.00</span>
+            </div>
+
+            <hr class="order-divider" />
+
+            <div class="order-total">
+              <span>Total:</span>
+              <span class="total-amount" id="totalAmount">$1357.97</span>
+            </div>
+
+            <!-- Checkout -->
+            <button class="btn-checkout" type="button">Checkout</button>
+
+            <!-- Payment icons -->
+            <div class="payment-icons">
+              <div class="pay-icon amex">AMEX</div>
+              <div class="pay-icon master">●●</div>
+              <div class="pay-icon paypal">P</div>
+              <div class="pay-icon visa">VISA</div>
+              <div class="pay-icon apple"> Pay</div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- ================================================
+             SAVED FOR LATER
+        ================================================ -->
+        <div class="saved-later-section">
+          <h3>Saved for later</h3>
+          <div class="saved-grid">
+
+            <div class="saved-card">
+              <div class="saved-card-img">
+                <img src="assets/smartwatch.png" alt="Saved item 1"
+                  onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="saved-card-body">
+                <p class="sc-price">$99.50</p>
+                <p class="sc-name">GoPro HERO6 4K Action Camera - Black</p>
+                <button class="btn-move-cart" type="button">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                  Move to cart
+                </button>
+              </div>
+            </div>
+
+            <div class="saved-card">
+              <div class="saved-card-img">
+                <img src="assets/phone.png" alt="Saved item 2"
+                  onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="saved-card-body">
+                <p class="sc-price">$99.50</p>
+                <p class="sc-name">smart Phone - S65</p>
+                <button class="btn-move-cart" type="button">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                  Move to cart
+                </button>
+              </div>
+            </div>
+
+            <div class="saved-card">
+              <div class="saved-card-img">
+                <img src="assets/table.png" alt="Saved item 3"
+                  onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="saved-card-body">
+                <p class="sc-price">$99.50</p>
+                <p class="sc-name">Office Table - Black</p>
+                <button class="btn-move-cart" type="button">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                  Move to cart
+                </button>
+              </div>
+            </div>
+
+            <div class="saved-card">
+              <div class="saved-card-img">
+                <img src="assets/sofa.png" alt="Saved item 4"
+                  onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="saved-card-body">
+                <p class="sc-price">$99.50</p>
+                <p class="sc-name">Sofa & Chair - Pink</p>
+                <button class="btn-move-cart" type="button">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                  Move to cart
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ================================================
+             PROMO BANNER
+        ================================================ -->
+        <div class="promo-banner">
+          <div class="promo-banner-text">
+            <h3>Super discount on more than 100 USD</h3>
+            <p>Have you ever finally just write dummy info</p>
+          </div>
+          <button class="btn-orange" type="button">Shop now</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- PAGE NAV -->
+  <div class="inner">
+    <nav class="page-nav">
+      <a href="page3-product.html" class="arrow">&lsaquo;</a>
+      <a href="index.html">1</a>
+      <a href="page2-listing.html">2</a>
+      <a href="page3-product.html">3</a>
+      <a href="page4-cart.html" class="active">4</a>
+      <a href="page5-contact.html" class="arrow">&rsaquo;</a>
+    </nav>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            Brand
+          </a>
+          <p>Best information about the company goes here but now lorem ipsum is gone.</p>
+          <div class="footer-socials">
+  <a href="#" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+  </a>
+  <a href="#" aria-label="Twitter">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+  </a>
+  <a href="#" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="#" aria-label="YouTube">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+  </a>
+  <a href="#" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+        </div>
+        <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+        <div class="footer-col"><h4>Partnership</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+        <div class="footer-col"><h4>Information</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Money Refund</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact us</a></li></ul></div>
+        <div class="footer-col">
+  <h4>For users</h4>
+  <ul>
+    <li><a href="#">Login</a></li>
+    <li><a href="#">Register</a></li>
+    <li><a href="#">Settings</a></li>
+    <li><a href="#">My Orders</a></li>
+  </ul>
+</div>
+
+<div class="footer-col">
+  <h4>Get app</h4>
+  <div class="footer-apps">
+    <div class="app-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      <div><span>Download on the</span><strong>App Store</strong></div>
+    </div>
+    <div class="app-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.67.19 1.01.04l12.2-6.98-2.54-2.54-10.67 9.48zM20.7 9.59L17.5 7.74l-2.85 2.86 2.85 2.85 3.22-1.86c.92-.53.92-1.47 0-2zM2.1.25C1.8.53 1.63.97 1.63 1.55v20.9c0 .58.17 1.02.47 1.3l.07.06 11.7-11.7v-.27L2.17.2l-.07.05zM14.28 11.54L3.17.43l-.07.05c.3.29.47.73.47 1.3v20.9c0 .57.17 1.01.47 1.3z"/></svg>
+      <div><span>Get it on</span><strong>Google Play</strong></div>
+    </div>
+  </div>
+</div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2023 Ecommerce.</span>
+        <select><option>🌐 English</option><option>Deutsch</option><option>Français</option></select>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/page4-cart.js"></script>
+
+</body>
+</html>

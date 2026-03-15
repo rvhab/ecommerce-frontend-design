@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand – Product Listing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/page2-listing.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        Brand
+      </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Search" />
+        <select class="cat-select"><option>All category</option><option selected>Electronics</option><option>Clothing</option></select>
+        <button class="search-btn" type="button">Search</button>
+      </div>
+      <nav class="topbar-icons">
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</div>
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Message</div>
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>Orders</div>
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>My VP</div>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="inner">
+      <button class="navbar-allcat" type="button">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        All category
+      </button>
+      <div class="navbar-links">
+        <a href="#">Hot offers</a><a href="#">Gift boxes</a><a href="#">Projects</a><a href="#">Menu Item</a>
+        <a href="#">Help <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></a>
+      </div>
+      <div class="navbar-right">
+        <span>English</span>
+        <select><option>USD</option><option>EUR</option></select>
+        <img class="flag-img" src="assets/pakistan-flag.png" alt="pakistan">
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="inner">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a><span>›</span>
+        <a href="#">Clothing &amp; wear</a><span>›</span>
+        <a href="#">Men's wear</a><span>›</span>
+        <span class="current">Mobile accessory</span>
+      </nav>
+    </div>
+
+    <section class="listing-section">
+      <div class="inner">
+        <div class="listing-layout">
+
+          <!-- SIDEBAR FILTERS -->
+          <aside class="filter-sidebar">
+
+            <div class="filter-group">
+              <div class="filter-group-title">Category
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" checked /> Mobile accessory</label>
+                <label class="filter-check"><input type="checkbox" /> Electronics</label>
+                <label class="filter-check"><input type="checkbox" /> Smartphones</label>
+                <label class="filter-check"><input type="checkbox" /> Modern tech</label>
+                <a class="see-all" href="#">See all</a>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Brands
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" checked /> Samsung</label>
+                <label class="filter-check"><input type="checkbox" checked /> Apple</label>
+                <label class="filter-check"><input type="checkbox" /> Huawei</label>
+                <label class="filter-check"><input type="checkbox" checked /> Pocco</label>
+                <label class="filter-check"><input type="checkbox" /> Lenovo</label>
+                <a class="see-all" href="#">See all</a>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Features
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" checked /> Metallic</label>
+                <label class="filter-check"><input type="checkbox" /> Plastic cover</label>
+                <label class="filter-check"><input type="checkbox" /> 8GB Ram</label>
+                <label class="filter-check"><input type="checkbox" /> Super power</label>
+                <label class="filter-check"><input type="checkbox" /> Large Memory</label>
+                <a class="see-all" href="#">See all</a>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Price range
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="price-inputs">
+                <input type="number" placeholder="Min" />
+                <input type="number" placeholder="Max" />
+              </div>
+              <button class="btn btn-primary" style="width:100%;font-size:13px;padding:7px;" type="button">Apply</button>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Condition
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="radio" name="condition" checked /> Any</label>
+                <label class="filter-check"><input type="radio" name="condition" /> Refurbished</label>
+                <label class="filter-check"><input type="radio" name="condition" /> Brand new</label>
+                <label class="filter-check"><input type="radio" name="condition" /> Old items</label>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Ratings
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="filter-options">
+                <label class="star-row"><input type="radio" name="rating" /> <span class="stars">★★★★★</span></label>
+                <label class="star-row"><input type="radio" name="rating" checked /> <span class="stars">★★★★</span><span style="color:#ddd">★</span></label>
+                <label class="star-row"><input type="radio" name="rating" /> <span class="stars">★★★</span><span style="color:#ddd">★★</span></label>
+                <label class="star-row"><input type="radio" name="rating" /> <span class="stars">★★</span><span style="color:#ddd">★★★</span></label>
+                <label class="star-row"><input type="radio" name="rating" /> <span class="stars">★</span><span style="color:#ddd">★★★★</span></label>
+              </div>
+            </div>
+
+          </aside>
+
+          <!-- RIGHT PANEL -->
+          <div class="listing-right">
+
+            <!-- Results bar -->
+            <div class="results-bar">
+              <p class="count"><strong>12,911 items</strong> in Mobile accessory</p>
+              <div class="results-bar-right">
+                <label class="verified-only"><input type="checkbox" checked /> Verified only</label>
+
+                <select class="featured-select">
+                  <option>Featured</option>
+                  <option>Price: Low to High</option>
+                  <option>Price: High to Low</option>
+                  <option>Best Rated</option>
+                </select>
+                <div class="view-btns">
+                  <button class="view-btn active" type="button" id="gridViewBtn" aria-label="Grid view">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                  </button>
+                  <button class="view-btn" type="button" id="listViewBtn" aria-label="List view">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="filter-tags" id="filterTags">
+              <span class="filter-tag">Samsung <span class="tag-x">×</span></span>
+              <span class="filter-tag">Apple <span class="tag-x">×</span></span>
+              <span class="filter-tag">Poco <span class="tag-x">×</span></span>
+              <span class="filter-tag">Metallic <span class="tag-x">×</span></span>
+              <span class="filter-tag">4 star <span class="tag-x">×</span></span>
+              <span class="filter-tag">3 star <span class="tag-x">×</span></span>
+              <button class="clear-all-btn" type="button">Clear all filter</button>
+            </div>
+
+            <div class="product-list grid-view" id="productList">
+
+              <article class="product-list-card">
+                <button class="wish-btn" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+                <div class="plc-img"><img src="assets/canon.png" alt="Canon Camera"></div>
+                <div class="plc-info">
+                  <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+                  <div class="plc-price-row"><span class="plc-price">$998.00</span><span class="plc-old-price">$1128.00</span></div>
+                  <div class="plc-rating"><span class="stars">★★★★★</span><span class="count">7.5 • 154 orders •</span><span class="plc-tag green" style="padding:1px 6px;">Free Shipping</span></div>
+                  <p class="plc-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  <a href="page3-product.html" class="plc-view">View details</a>
+                </div>
+              </article>
+
+              <article class="product-list-card">
+                <button class="wish-btn" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+                <div class="plc-img"><img src="assets/gopro.png" alt="Go-Pro Camera"></div>
+                <div class="plc-info">
+                  <h3>GoPro HERO6 4K Action Camera - Black</h3>
+                  <div class="plc-price-row"><span class="plc-price">$998.00</span></div>
+                  <div class="plc-rating"><span class="stars">★★★★★</span><span class="count">7.5 • 154 orders •</span><span class="plc-tag green" style="padding:1px 6px;">Free Shipping</span></div>
+                  <p class="plc-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  <a href="page3-product.html" class="plc-view">View details</a>
+                </div>
+              </article>
+
+              <article class="product-list-card">
+                <button class="wish-btn" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+                <div class="plc-img"><img src="assets/headphone.png" alt="headphone"></div>
+                <div class="plc-info">
+                  <h3>SONY Headphone - Grey</h3>
+                  <div class="plc-price-row"><span class="plc-price">$998.00</span></div>
+                  <div class="plc-rating"><span class="stars">★★★★★</span><span class="count">7.5 • 154 orders •</span><span class="plc-tag green" style="padding:1px 6px;">Free Shipping</span></div>
+                  <p class="plc-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  <a href="page3-product.html" class="plc-view">View details</a>
+                </div>
+              </article>
+
+              <article class="product-list-card">
+                <button class="wish-btn" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+                <div class="plc-img"><img src="assets/laptop.png" alt="Laptop"></div>
+                <div class="plc-info">
+                  <h3>HP Laptop 4GB RAM - Black</h3>
+                  <div class="plc-price-row"><span class="plc-price">$998.00</span></div>
+                  <div class="plc-rating"><span class="stars">★★★★★</span><span class="count">7.5 • 154 orders •</span><span class="plc-tag green" style="padding:1px 6px;">Free Shipping</span></div>
+                  <p class="plc-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  <a href="page3-product.html" class="plc-view">View details</a>
+                </div>
+              </article>
+
+              <article class="product-list-card">
+                <button class="wish-btn" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+                <div class="plc-img"><img src="assets/smartwatch.png" alt="Smart watch"></div>
+                <div class="plc-info">
+                  <h3>R0-10 Smart Watch - Black</h3>
+                  <div class="plc-price-row"><span class="plc-price">$998.00</span><span class="plc-old-price">$1128.00</span></div>
+                  <div class="plc-rating"><span class="stars">★★★★★</span><span class="count">7.5 • 154 orders •</span><span class="plc-tag green" style="padding:1px 6px;">Free Shipping</span></div>
+                  <p class="plc-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  <a href="page3-product.html" class="plc-view">View details</a>
+                </div>
+              </article>
+
+              <article class="product-list-card">
+                <button class="wish-btn" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+                <div class="plc-img"><img src="assets/phone.png" alt="Smartphones"></div>
+                <div class="plc-info">
+                  <h3>Sparc x32 ultra 256GB - Brown</h3>
+                  <div class="plc-price-row"><span class="plc-price">$998.00</span></div>
+                  <div class="plc-rating"><span class="stars">★★★★★</span><span class="count">7.5 • 154 orders •</span><span class="plc-tag green" style="padding:1px 6px;">Free Shipping</span></div>
+                  <p class="plc-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  <a href="page3-product.html" class="plc-view">View details</a>
+                </div>
+              </article>
+
+            </div>
+
+            
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <div class="inner">
+      <div class="newsletter">
+        <h3>Subscribe on our newsletter</h3>
+        <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="✉  Email" />
+          <button type="button">Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- PAGE NAV -->
+  <div class="inner">
+    <nav class="page-nav">
+      <a href="index.html" class="arrow">&lsaquo;</a>
+      <a href="index.html">1</a>
+      <a href="page2-listing.html" class="active">2</a>
+      <a href="page3-product.html">3</a>
+      <a href="page4-cart.html">4</a>
+    
+      <a href="page3-product.html" class="arrow">&rsaquo;</a>
+    </nav>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>Brand</a>
+          <p>Best information about the company goes here but now lorem ipsum is gone.</p>
+         <div class="footer-socials">
+  <a href="#" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+  </a>
+  <a href="#" aria-label="Twitter">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+  </a>
+  <a href="#" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="#" aria-label="YouTube">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+  </a>
+  <a href="#" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+</div>
+        <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+        <div class="footer-col"><h4>Partnership</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+        <div class="footer-col"><h4>Information</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Money Refund</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact us</a></li></ul></div>
+        <div class="footer-col">
+  <h4>For users</h4>
+  <ul>
+    <li><a href="#">Login</a></li>
+    <li><a href="#">Register</a></li>
+    <li><a href="#">Settings</a></li>
+    <li><a href="#">My Orders</a></li>
+  </ul>
+</div>
+
+<div class="footer-col">
+  <h4>Get app</h4>
+  <div class="footer-apps">
+    <div class="app-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      <div><span>Download on the</span><strong>App Store</strong></div>
+    </div>
+    <div class="app-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.67.19 1.01.04l12.2-6.98-2.54-2.54-10.67 9.48zM20.7 9.59L17.5 7.74l-2.85 2.86 2.85 2.85 3.22-1.86c.92-.53.92-1.47 0-2zM2.1.25C1.8.53 1.63.97 1.63 1.55v20.9c0 .58.17 1.02.47 1.3l.07.06 11.7-11.7v-.27L2.17.2l-.07.05zM14.28 11.54L3.17.43l-.07.05c.3.29.47.73.47 1.3v20.9c0 .57.17 1.01.47 1.3z"/></svg>
+      <div><span>Get it on</span><strong>Google Play</strong></div>
+    </div>
+  </div>
+</div>
+      </div>
+      <div class="footer-bottom"><span>© 2023 Ecommerce.</span><select><option>🌐 English</option><option>Deutsch</option></select></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/page2-listing.js"></script>
+</body>
+</html>

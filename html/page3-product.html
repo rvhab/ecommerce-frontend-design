@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand – Product Detail</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/page3-product.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       TOP BAR
+  ================================================ -->
+  <header class="top-bar">
+    <div class="inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        Brand
+      </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Search" />
+        <select class="cat-select"><option>All category</option><option>Electronics</option><option selected>Clothing</option></select>
+        <button class="search-btn" type="button">Search</button>
+      </div>
+      <nav class="topbar-icons">
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</div>
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Message</div>
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>Orders</div>
+        <div class="topbar-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>My cart</div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================================================
+       NAVBAR
+  ================================================ -->
+  <nav class="navbar">
+    <div class="inner">
+      <button class="navbar-allcat" type="button">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        All category
+      </button>
+      <div class="navbar-links">
+        <a href="#">Hot offers</a><a href="#">Gift boxes</a><a href="#">Projects</a><a href="#">Menu item</a>
+        <a href="#">Help <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="12" height="12"><polyline points="6 9 12 15 18 9"/></svg></a>
+      </div>
+      <div class="navbar-right">
+        <span>English</span>
+        <select><option>USD</option><option>EUR</option></select>
+        <img class="flag-img" src="assets/pakistan-flag.png" alt="Pakistan">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="12" height="12"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="inner">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a><span>›</span>
+        <a href="#">Clothings</a><span>›</span>
+        <a href="#">Men's wear</a><span>›</span>
+        <span class="current">Summer clothing</span>
+      </nav>
+    </div>
+
+    <!-- ================================================
+         PRODUCT DETAIL CARD
+    ================================================ -->
+    <section class="product-detail-section">
+      <div class="inner">
+        <div class="product-detail-card">
+
+          <div class="pd-gallery">
+            <div class="pd-main-img">
+              
+              <img id="mainProductImg" src="assets/tshirt.png" alt="Mens Half Sleeve T-shirt"
+                onerror="this.parentElement.innerHTML='<div style=\'font-size:11px;color:#aaa;text-align:center;\'>Add image:<br>assets/tshirt-main.jpg<br>(300×300px)</div>'" />
+            </div>
+            <div class="pd-thumbnails">
+              
+              <div class="pd-thumb active">
+                <img src="assets/tshirt.png" alt="view 1"
+                  onerror="this.style.display='none'" />
+              </div>
+              <div class="pd-thumb">
+                <img src="assets/black-tshirt.png" alt="view 2" onerror="this.style.display='none'" />
+              </div>
+              <div class="pd-thumb">
+                <img src="assets/purple-tshirt.png" alt="view 3" onerror="this.style.display='none'" />
+              </div>
+              <div class="pd-thumb">
+                <img src="assets/white-tshirt.png" alt="view 4" onerror="this.style.display='none'" />
+              </div>
+              <div class="pd-thumb">
+                <img src="assets/green-tshirt.png" alt="view 5" onerror="this.style.display='none'" />
+              </div>
+              <div class="pd-thumb">
+                <img src="assets/red-tshirt.png" alt="view 6" onerror="this.style.display='none'" />
+              </div>
+            </div>
+          </div>
+
+          <div class="pd-info">
+
+            <div class="pd-stock">
+              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              In stock
+            </div>
+
+            <h1 class="pd-title">Mens Half Sleeve T-shirt Cotton Base Layer Slim Muscle</h1>
+
+            <div class="pd-rating-row">
+              <span class="stars">★★★★★</span>
+              <span class="score">9.3</span>
+              <span class="sep">|</span>
+              <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="14" height="14"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+              <span>32 reviews</span>
+              <span class="sep">|</span>
+              <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="14" height="14"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+              <span>154 sold</span>
+            </div>
+
+            <div class="pd-price-tiers">
+              <div class="price-tier">
+                <span class="tier-price">$98.00</span>
+                <span class="tier-qty">50-100 pcs</span>
+              </div>
+              <div class="price-tier">
+                <span class="tier-price">$90.00</span>
+                <span class="tier-qty">100-700 pcs</span>
+              </div>
+              <div class="price-tier">
+                <span class="tier-price">$78.00</span>
+                <span class="tier-qty">700+ pcs</span>
+              </div>
+            </div>
+            <!-- Specs table -->
+            <div class="pd-specs">
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Price:</span>
+                <span class="pd-spec-value">Negotiable</span>
+              </div>
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Type:</span>
+                <span class="pd-spec-value">Classic shirt</span>
+              </div>
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Material:</span>
+                <span class="pd-spec-value">Cotton material</span>
+              </div>
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Design:</span>
+                <span class="pd-spec-value">Modern nice</span>
+              </div>
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Customization:</span>
+                <span class="pd-spec-value">Customized logo and design custom packages</span>
+              </div>
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Protection:</span>
+                <span class="pd-spec-value">Refund Policy</span>
+              </div>
+              <div class="pd-spec-row">
+                <span class="pd-spec-label">Warranty:</span>
+                <span class="pd-spec-value">2 years full warranty</span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="pd-supplier-card">
+
+            <div class="supplier-info-box">
+              <div class="supplier-header">
+                <div class="supplier-avatar">R</div>
+                <div class="supplier-header-info">
+                  <p>Supplier</p>
+                  <strong>Guanjoi Trading LLC</strong>
+                </div>
+              </div>
+
+              <div class="supplier-meta">
+                <div class="supplier-meta-row">
+                  <span class="flag">🇩🇪</span>
+                  <span>Germany, Berlin</span>
+                </div>
+              </div>
+
+              <div class="supplier-badges">
+                <div class="supplier-badge">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                  Verified Seller
+                </div>
+                <div class="supplier-badge">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+                  Worldwide shipping
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-send-inquiry" style="width:100%;" type="button">Send inquiry</button>
+              <a href="#" style="text-align:center;font-size:13px;color:var(--blue);display:block;">Seller's profile</a>
+            </div>
+
+            <button class="save-later" type="button">
+              <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              Save for later
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- ================================================
+             TABS + YOU MAY LIKE
+        ================================================ -->
+        <div class="pd-tabs-section">
+
+          <div class="pd-tabs-card">
+            <div class="tab-nav">
+              <button class="tab-btn active" data-tab="tab-description">Description</button>
+              <button class="tab-btn" data-tab="tab-reviews">Reviews</button>
+              <button class="tab-btn" data-tab="tab-shipping">Shipping</button>
+              <button class="tab-btn" data-tab="tab-seller">About seller</button>
+            </div>
+
+            <div class="tab-content">
+
+              <div class="tab-pane active" id="tab-description">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+
+                <table class="tab-specs-table">
+                  <tr><td>Model</td><td>#8786867</td></tr>
+                  <tr><td>Style</td><td>Classic style</td></tr>
+                  <tr><td>Certificate</td><td>ISO-898921212</td></tr>
+                  <tr><td>Size</td><td>Medium</td></tr>
+                  <tr><td>Material</td><td>Cotton</td></tr>
+                </table>
+
+                <div class="feature-list">
+                  <div class="feature-item">
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                    Some great feature name here
+                  </div>
+                  <div class="feature-item">
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                    Lorem ipsum dolor sit amet, consectetur
+                  </div>
+                  <div class="feature-item">
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                    Duis aute irure dolor in reprehenderit
+                  </div>
+                  <div class="feature-item">
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                    Some great feature name here
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane" id="tab-reviews">
+                <p>Customer reviews will appear here. Overall rating: <strong>9.3/10</strong> from 32 reviews.</p>
+                <p>Great product quality and fast shipping. Highly recommended by verified buyers.</p>
+              </div>
+
+              <div class="tab-pane" id="tab-shipping">
+                <p><strong>Free Worldwide Shipping</strong> on orders over $50.</p>
+                <p>Standard delivery: 7–14 business days. Express delivery: 3–5 business days. Tracked shipping available on all orders.</p>
+              </div>
+
+              <div class="tab-pane" id="tab-seller">
+                <p><strong>Guanjoi Trading LLC</strong> — Verified Seller based in Germany, Berlin.</p>
+                <p>We specialize in premium apparel and electronics. All products come with a full 2-year warranty and refund policy.</p>
+              </div>
+
+            </div>
+          </div>
+          <div class="you-may-like">
+            <h4>You may like</h4>
+
+            <div class="like-item">
+              <div class="like-img">
+                <img src="assets/blazer.png" alt="Blazer" onerror="this.style.display='none'" />
+              </div>
+              <div class="like-info">
+                <p class="like-name">Men Blazers Sets Elegant Formal</p>
+                <p class="like-price">$7.00 – $99.50</p>
+              </div>
+            </div>
+
+            <div class="like-item">
+              <div class="like-img">
+                <img src="assets/polo-shirt.png" alt="Shirt" onerror="this.style.display='none'" />
+              </div>
+              <div class="like-info">
+                <p class="like-name">Men Shirt Sleeve Polo Contrast</p>
+                <p class="like-price">$7.00 – $99.50</p>
+              </div>
+            </div>
+
+            <div class="like-item">
+              <div class="like-img">
+                <img src="assets/smartwatch.png" alt="Watch" onerror="this.style.display='none'" />
+              </div>
+              <div class="like-info">
+                <p class="like-name">Apple Watch Series Space Gray</p>
+                <p class="like-price">$7.00 – $99.50</p>
+              </div>
+            </div>
+
+            <div class="like-item">
+              <div class="like-img">
+                <img src="assets/socks.png" alt="Socks" onerror="this.style.display='none'" />
+              </div>
+              <div class="like-info">
+                <p class="like-name">Basketball Crew Socks Long Stuff</p>
+                <p class="like-price">$7.00 – $99.50</p>
+              </div>
+            </div>
+
+            <div class="like-item">
+              <div class="like-img">
+                <img src="assets/white-tshirt.png" alt="T-shirt" onerror="this.style.display='none'" />
+              </div>
+              <div class="like-info">
+                <p class="like-name">New Summer Men's castrol T-Shirts</p>
+                <p class="like-price">$7.00 – $99.50</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- ================================================
+             RELATED PRODUCTS
+        ================================================ -->
+        <section class="related-section">
+          <h2 class="section-title">Related products</h2>
+          <div class="related-grid">
+
+            <div class="related-card">
+              <div class="related-img">
+                <img src="assets/jeans-short.png" alt="Related 1" onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="related-info">
+                <p class="rname">Men jeans shorts</p>
+                <p class="rprice">$32.00–$40.00</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-img">
+                <img src="assets/brown-coat.png" alt="Related 2" onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="related-info">
+                <p class="rname">Brown Parachute Coat</p>
+                <p class="rprice">$32.00–$40.00</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-img">
+                <img src="assets/socks.png" alt="Related 3" onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="related-info">
+                <p class="rname">Basketball Crew Socks Long Stuff</p>
+                <p class="rprice">$32.00–$40.00</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-img">
+                <img src="assets/red-tshirt.png" alt="Related 4" onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="related-info">
+                <p class="rname">Men Half Sleeve Red Shirt</p>
+                <p class="rprice">$32.00–$40.00</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-img">
+                <img src="assets/dress.png" alt="Related 5" onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="related-info">
+                <p class="rname">Women Black Maxi Dress</p>
+                <p class="rprice">$32.00–$40.00</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-img">
+                <img src="assets/jeans-bag.png" alt="Related 6" onerror="this.parentElement.style.background='#eee'" />
+              </div>
+              <div class="related-info">
+                <p class="rname">Men Jeans Travel Bag</p>
+                <p class="rprice">$32.00–$40.00</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ================================================
+             PROMO BANNER
+        ================================================ -->
+        <div class="promo-banner">
+          <div class="promo-banner-text">
+            <h3>Super discount on more than 100 USD</h3>
+            <p>Have you ever finally just write dummy info</p>
+          </div>
+          <button class="btn-orange" type="button">Shop now</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PAGE NAV -->
+  <div class="inner">
+    <nav class="page-nav">
+      <a href="page2-listing.html" class="arrow">&lsaquo;</a>
+      <a href="index.html">1</a>
+      <a href="page2-listing.html">2</a>
+      <a href="page3-product.html" class="active">3</a>
+      <a href="page4-cart.html">4</a>
+      <a href="page4-cart.html" class="arrow">&rsaquo;</a>
+    </nav>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            Brand
+          </a>
+          <p>Best information about the company goes here but now lorem ipsum is gone.</p>
+          <div class="footer-socials">
+  <a href="#" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+  </a>
+  <a href="#" aria-label="Twitter">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+  </a>
+  <a href="#" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="#" aria-label="YouTube">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+  </a>
+  <a href="#" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+        </div>
+        <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+        <div class="footer-col"><h4>Partnership</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+        <div class="footer-col"><h4>Information</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Money Refund</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact us</a></li></ul></div>
+        <div class="footer-col">
+  <h4>For users</h4>
+  <ul>
+    <li><a href="#">Login</a></li>
+    <li><a href="#">Register</a></li>
+    <li><a href="#">Settings</a></li>
+    <li><a href="#">My Orders</a></li>
+  </ul>
+</div>
+
+<div class="footer-col">
+  <h4>Get app</h4>
+  <div class="footer-apps">
+    <div class="app-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      <div><span>Download on the</span><strong>App Store</strong></div>
+    </div>
+    <div class="app-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.67.19 1.01.04l12.2-6.98-2.54-2.54-10.67 9.48zM20.7 9.59L17.5 7.74l-2.85 2.86 2.85 2.85 3.22-1.86c.92-.53.92-1.47 0-2zM2.1.25C1.8.53 1.63.97 1.63 1.55v20.9c0 .58.17 1.02.47 1.3l.07.06 11.7-11.7v-.27L2.17.2l-.07.05zM14.28 11.54L3.17.43l-.07.05c.3.29.47.73.47 1.3v20.9c0 .57.17 1.01.47 1.3z"/></svg>
+      <div><span>Get it on</span><strong>Google Play</strong></div>
+    </div>
+  </div>
+</div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2023 Ecommerce.</span>
+        <select><option>🌐 English</option><option>Deutsch</option><option>Français</option></select>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/page3-product.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,256 @@
+/* =============================================
+   page2-listing.css — Product Listing Page
+============================================= */
+
+/* BREADCRUMB */
+.breadcrumb { padding: 10px 0; font-size: 12px; color: var(--gray-500); }
+.breadcrumb a { color: var(--gray-500); transition: color .2s; }
+.breadcrumb a:hover { color: var(--blue); }
+.breadcrumb span { margin: 0 6px; }
+.breadcrumb .current { color: var(--dark); }
+
+/* LISTING LAYOUT */
+.listing-section { padding: 16px 0 24px; }
+.listing-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  align-items: start;
+  width: 100%;
+}
+
+/* SIDEBAR */
+.filter-sidebar {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-200);
+  overflow: hidden;
+  position: sticky;
+  top: 12px;
+}
+.filter-group { border-bottom: 1px solid var(--gray-200); padding: 14px 16px; }
+.filter-group:last-child { border-bottom: none; }
+.filter-group-title {
+  font-size: 14px; font-weight: 600; margin-bottom: 12px;
+  display: flex; align-items: center; justify-content: space-between;
+  cursor: pointer; user-select: none;
+}
+.filter-group-title svg { width: 14px; height: 14px; transition: transform .2s; flex-shrink: 0; }
+.filter-group-title.collapsed svg { transform: rotate(-90deg); }
+.filter-group-title.collapsed + .filter-options { display: none; }
+.filter-group-title.collapsed + .price-inputs   { display: none; }
+.filter-options { display: flex; flex-direction: column; gap: 8px; }
+
+.filter-check {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: var(--gray-700); cursor: pointer;
+}
+.filter-check input[type="checkbox"],
+.filter-check input[type="radio"] {
+  width: 15px; height: 15px; accent-color: var(--blue); cursor: pointer; flex-shrink: 0;
+}
+.filter-check:hover { color: var(--blue); }
+
+.see-all { font-size: 12px; color: var(--blue); margin-top: 4px; display: inline-block; cursor: pointer; }
+.see-all:hover { text-decoration: underline; }
+
+.price-inputs { display: flex; gap: 8px; margin-bottom: 10px; }
+.price-inputs input {
+  flex: 1; padding: 6px 8px; border: 1px solid var(--gray-300);
+  border-radius: var(--radius); font-size: 12px; outline: none; width: 100%;
+}
+.price-inputs input:focus { border-color: var(--blue); }
+
+.star-row { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--gray-700); cursor: pointer; padding: 2px 0; }
+.star-row input[type="radio"] { accent-color: var(--blue); cursor: pointer; }
+.stars { color: #F5A623; font-size: 13px; letter-spacing: 1px; }
+
+/* RESULTS BAR */
+.listing-right { min-width: 0; }
+.results-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px; flex-wrap: wrap; gap: 8px;
+}
+.results-bar .count { font-size: 13px; color: var(--gray-700); }
+.results-bar .count strong { color: var(--dark); font-weight: 600; }
+.results-bar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.verified-only { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--gray-700); cursor: pointer; }
+.verified-only input { accent-color: var(--blue); cursor: pointer; }
+
+.featured-select {
+  padding: 6px 10px; border: 1.5px solid var(--gray-300); border-radius: var(--radius);
+  font-size: 13px; outline: none; cursor: pointer; background: var(--white); transition: border-color .2s;
+}
+.featured-select:focus { border-color: var(--blue); }
+
+.view-btns { display: flex; gap: 4px; }
+.view-btn {
+  width: 32px; height: 32px; border: 1.5px solid var(--gray-300); border-radius: var(--radius);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; background: var(--white); transition: all .2s;
+}
+.view-btn:hover,
+.view-btn.active { border-color: var(--blue); color: var(--blue); background: #EBF3FF; }
+.view-btn svg { width: 15px; height: 15px; }
+
+/* ACTIVE FILTER TAGS */
+.filter-tags {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
+}
+.filter-tag {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 10px; border: 1.5px solid var(--gray-300); border-radius: 20px;
+  font-size: 12px; font-weight: 500; background: var(--white); cursor: pointer; transition: all .2s;
+}
+.filter-tag:hover { border-color: var(--red); color: var(--red); }
+.filter-tag .tag-x { font-size: 14px; line-height: 1; color: var(--gray-500); }
+.filter-tag:hover .tag-x { color: var(--red); }
+.clear-all-btn {
+  font-size: 12px; color: var(--blue); cursor: pointer; white-space: nowrap;
+  background: none; border: none; padding: 0; font-family: var(--font);
+}
+.clear-all-btn:hover { text-decoration: underline; }
+
+/* =============================================
+   LIST VIEW
+============================================= */
+.product-list { display: flex; flex-direction: column; gap: 14px; }
+
+.product-list-card {
+  background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius);
+  display: grid; grid-template-columns: 200px 1fr;
+  overflow: hidden; cursor: pointer;
+  transition: box-shadow .2s, border-color .2s; position: relative;
+}
+.product-list-card:hover { box-shadow: var(--shadow-md); border-color: var(--blue); }
+
+/* ✅ WISHLIST BUTTON — pink/red heart */
+.wish-btn {
+  position: absolute; bottom: 14px; right: 14px;
+  width: 32px; height: 32px;
+  background: var(--white); border-radius: 50%;
+  border: 1.5px solid #f8c8cc;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all .2s; z-index: 1;
+}
+.wish-btn svg {
+  width: 16px; height: 16px;
+  stroke: #E53935;   /* ✅ pink/red stroke always */
+  fill: none;
+  transition: fill .2s;
+}
+.wish-btn:hover { border-color: #E53935; background: #fff0f0; }
+.wish-btn.wished svg { fill: #E53935; }  /* ✅ filled pink when wishlisted */
+
+.plc-img {
+  background: var(--gray-100); display: flex; align-items: center; justify-content: center;
+  padding: 16px; min-height: 180px; overflow: hidden;
+}
+.plc-img img { max-width: 100%; max-height: 160px; object-fit: contain; }
+
+.plc-info { padding: 18px 52px 18px 18px; display: flex; flex-direction: column; gap: 6px; }
+.plc-info h3 { font-size: 15px; font-weight: 600; color: var(--dark); line-height: 1.3; }
+
+.plc-price-row { display: flex; align-items: baseline; gap: 8px; }
+.plc-price { font-size: 20px; font-weight: 700; color: var(--dark); }
+.plc-old-price { font-size: 13px; color: var(--gray-500); text-decoration: line-through; }
+
+.plc-rating { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--gray-500); flex-wrap: wrap; }
+.plc-rating .stars { color: #F5A623; font-size: 13px; }
+
+.plc-tag { font-size: 11px; padding: 2px 8px; border-radius: 3px; font-weight: 500; }
+.plc-tag.green { background: #E8F5E9; color: var(--green); }
+.plc-tag.blue  { background: #E3F2FD; color: var(--blue); }
+
+.plc-desc {
+  font-size: 12px; color: var(--gray-500); line-height: 1.6;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.plc-view { font-size: 13px; color: var(--blue); font-weight: 500; margin-top: auto; display: inline-block; }
+.plc-view:hover { text-decoration: underline; }
+
+/* =============================================
+   GRID VIEW  ✅ Extra space fix
+============================================= */
+.product-list.grid-view {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  /* ✅ auto rows so cards don't stretch to fill empty space */
+  grid-auto-rows: auto;
+  align-items: start;
+}
+
+.product-list.grid-view .product-list-card {
+  grid-template-columns: 1fr;
+  display: flex;
+  flex-direction: column;
+  height: auto;          /* ✅ no forced height */
+  min-height: 0;         /* ✅ prevent stretch */
+}
+
+.product-list.grid-view .plc-img {
+  width: 100%;
+  height: 300px;         /* fixed image area height */
+  min-height: unset;     /* ✅ override list-view min-height */
+  padding: 20px;
+}
+
+.product-list.grid-view .plc-info {
+  padding: 14px 14px 46px 14px;
+  flex: 0 0 auto;        /* ✅ don't stretch info area */
+}
+
+.product-list.grid-view .plc-info h3 {
+  font-size: 13px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+/* Hide description in grid view */
+.product-list.grid-view .plc-desc { display: none; }
+
+.product-list.grid-view .plc-price  { font-size: 16px; }
+.product-list.grid-view .plc-rating { font-size: 11px; }
+
+.product-list.grid-view .wish-btn {
+  bottom: 12px; right: 12px;
+}
+
+/* =============================================
+   PAGINATION  (only one — bottom of list)
+============================================= */
+.pagination {
+  display: flex; align-items: center; justify-content: flex-end;
+  gap: 4px; margin-top: 20px;
+}
+.pagination-label { font-size: 13px; color: var(--gray-700); margin-right: 4px; }
+
+.page-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border: 1.5px solid var(--gray-300); border-radius: var(--radius);
+  font-size: 13px; font-weight: 500; background: var(--white); color: var(--gray-700);
+  cursor: pointer; transition: all .2s; text-decoration: none;
+}
+.page-btn:hover  { border-color: var(--blue); color: var(--blue); }
+.page-btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+.page-btn.arrow  { font-size: 16px; }
+
+/* =============================================
+   RESPONSIVE
+============================================= */
+@media (max-width: 1199px) {
+  .listing-layout { grid-template-columns: 190px 1fr; }
+  .product-list.grid-view { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 991px) {
+  .listing-layout { grid-template-columns: 1fr; }
+  .filter-sidebar { position: static; }
+  .product-list-card { grid-template-columns: 160px 1fr; }
+  .product-list.grid-view { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .product-list-card { grid-template-columns: 1fr; }
+  .product-list.grid-view { grid-template-columns: repeat(2, 1fr); }
+  .results-bar { flex-direction: column; align-items: flex-start; }
+}
