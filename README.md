@@ -9,7 +9,7 @@ A 4-page eCommerce website built with HTML, CSS and JavaScript.
 - Page 4: Shopping Cart
 
 ## Live Demo
-https://rvhab-ecommerce-frontend-37.netlify.app
+https://rvhab-ecommerce-frontend-design.netlify.app
 
 ## Built With
 - HTML5
